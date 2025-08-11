@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ANNOTATION_DOCUMENT AUTHOR="" DATE="2025-08-11T15:26:27-08:00"
+    FORMAT="3.0" VERSION="3.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+    <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
+        <MEDIA_DESCRIPTOR
+            MEDIA_URL="file:///C:/Users/HP/Desktop/Aro of Ada Land.mp4"
+            MIME_TYPE="video/mp4" RELATIVE_MEDIA_URL="./Aro of Ada Land.mp4"/>
+        <PROPERTY NAME="URN">urn:nl-mpi-tools-elan-eaf:57c44021-6f37-4d62-b6a0-78e395d98f5e</PROPERTY>
+        <PROPERTY NAME="lastUsedAnnotationId">27</PROPERTY>
+    </HEADER>
+    <TIME_ORDER>
+        <TIME_SLOT TIME_SLOT_ID="ts1" TIME_VALUE="80"/>
+        <TIME_SLOT TIME_SLOT_ID="ts2" TIME_VALUE="820"/>
+        <TIME_SLOT TIME_SLOT_ID="ts3" TIME_VALUE="1815"/>
+        <TIME_SLOT TIME_SLOT_ID="ts4" TIME_VALUE="11852"/>
+        <TIME_SLOT TIME_SLOT_ID="ts5" TIME_VALUE="13778"/>
+        <TIME_SLOT TIME_SLOT_ID="ts6" TIME_VALUE="20056"/>
+        <TIME_SLOT TIME_SLOT_ID="ts7" TIME_VALUE="20796"/>
+        <TIME_SLOT TIME_SLOT_ID="ts8" TIME_VALUE="25944"/>
+        <TIME_SLOT TIME_SLOT_ID="ts9" TIME_VALUE="26333"/>
+        <TIME_SLOT TIME_SLOT_ID="ts10" TIME_VALUE="30741"/>
+        <TIME_SLOT TIME_SLOT_ID="ts11" TIME_VALUE="31407"/>
+        <TIME_SLOT TIME_SLOT_ID="ts12" TIME_VALUE="37444"/>
+        <TIME_SLOT TIME_SLOT_ID="ts13" TIME_VALUE="37611"/>
+        <TIME_SLOT TIME_SLOT_ID="ts14" TIME_VALUE="44722"/>
+        <TIME_SLOT TIME_SLOT_ID="ts15" TIME_VALUE="44907"/>
+        <TIME_SLOT TIME_SLOT_ID="ts16" TIME_VALUE="48407"/>
+        <TIME_SLOT TIME_SLOT_ID="ts17" TIME_VALUE="49407"/>
+        <TIME_SLOT TIME_SLOT_ID="ts18" TIME_VALUE="55444"/>
+        <TIME_SLOT TIME_SLOT_ID="ts19" TIME_VALUE="56370"/>
+        <TIME_SLOT TIME_SLOT_ID="ts20" TIME_VALUE="59037"/>
+        <TIME_SLOT TIME_SLOT_ID="ts21" TIME_VALUE="59204"/>
+        <TIME_SLOT TIME_SLOT_ID="ts22" TIME_VALUE="63130"/>
+        <TIME_SLOT TIME_SLOT_ID="ts23" TIME_VALUE="63426"/>
+        <TIME_SLOT TIME_SLOT_ID="ts24" TIME_VALUE="65037"/>
+        <TIME_SLOT TIME_SLOT_ID="ts25" TIME_VALUE="65889"/>
+        <TIME_SLOT TIME_SLOT_ID="ts26" TIME_VALUE="67259"/>
+        <TIME_SLOT TIME_SLOT_ID="ts27" TIME_VALUE="67648"/>
+        <TIME_SLOT TIME_SLOT_ID="ts28" TIME_VALUE="73111"/>
+        <TIME_SLOT TIME_SLOT_ID="ts29" TIME_VALUE="73870"/>
+        <TIME_SLOT TIME_SLOT_ID="ts30" TIME_VALUE="75407"/>
+        <TIME_SLOT TIME_SLOT_ID="ts31" TIME_VALUE="76815"/>
+        <TIME_SLOT TIME_SLOT_ID="ts32" TIME_VALUE="79722"/>
+        <TIME_SLOT TIME_SLOT_ID="ts33" TIME_VALUE="80389"/>
+        <TIME_SLOT TIME_SLOT_ID="ts34" TIME_VALUE="98315"/>
+        <TIME_SLOT TIME_SLOT_ID="ts35" TIME_VALUE="98778"/>
+        <TIME_SLOT TIME_SLOT_ID="ts36" TIME_VALUE="101815"/>
+        <TIME_SLOT TIME_SLOT_ID="ts37" TIME_VALUE="101944"/>
+        <TIME_SLOT TIME_SLOT_ID="ts38" TIME_VALUE="106093"/>
+        <TIME_SLOT TIME_SLOT_ID="ts39" TIME_VALUE="106852"/>
+        <TIME_SLOT TIME_SLOT_ID="ts40" TIME_VALUE="112870"/>
+        <TIME_SLOT TIME_SLOT_ID="ts41" TIME_VALUE="113407"/>
+        <TIME_SLOT TIME_SLOT_ID="ts42" TIME_VALUE="120630"/>
+        <TIME_SLOT TIME_SLOT_ID="ts43" TIME_VALUE="121167"/>
+        <TIME_SLOT TIME_SLOT_ID="ts44" TIME_VALUE="122852"/>
+        <TIME_SLOT TIME_SLOT_ID="ts45" TIME_VALUE="123519"/>
+        <TIME_SLOT TIME_SLOT_ID="ts46" TIME_VALUE="124352"/>
+        <TIME_SLOT TIME_SLOT_ID="ts47" TIME_VALUE="125185"/>
+        <TIME_SLOT TIME_SLOT_ID="ts48" TIME_VALUE="126204"/>
+        <TIME_SLOT TIME_SLOT_ID="ts49" TIME_VALUE="126500"/>
+        <TIME_SLOT TIME_SLOT_ID="ts50" TIME_VALUE="128519"/>
+        <TIME_SLOT TIME_SLOT_ID="ts51" TIME_VALUE="129611"/>
+        <TIME_SLOT TIME_SLOT_ID="ts52" TIME_VALUE="130111"/>
+        <TIME_SLOT TIME_SLOT_ID="ts53" TIME_VALUE="130352"/>
+        <TIME_SLOT TIME_SLOT_ID="ts54" TIME_VALUE="131074"/>
+    </TIME_ORDER>
+    <TIER ANNOTATOR="Babatunde Stephen"
+        LINGUISTIC_TYPE_REF="Translation"
+        PARTICIPANT="Ibrahim O̩lásúnkànmí Ògúnléye" TIER_ID="Aro of Ada Land - Translation">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a1"
+                TIME_SLOT_REF1="ts3" TIME_SLOT_REF2="ts4">
+                <ANNOTATION_VALUE>My name is Ibrahim O̩lásúnkànmí Ògúnléye, Àró of Adà Land.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a2"
+                TIME_SLOT_REF1="ts7" TIME_SLOT_REF2="ts8">
+                <ANNOTATION_VALUE>The history attached to Adà  is quite much just like my father said earlier.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a3"
+                TIME_SLOT_REF1="ts9" TIME_SLOT_REF2="ts10">
+                <ANNOTATION_VALUE> In those days, you know there was war, they do fight battles.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a4"
+                TIME_SLOT_REF1="ts11" TIME_SLOT_REF2="ts12">
+                <ANNOTATION_VALUE>When we get to a place, they will enslave  them and when they go somewhere else they will scatter them.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a5"
+                TIME_SLOT_REF1="ts13" TIME_SLOT_REF2="ts14">
+                <ANNOTATION_VALUE>So, our forefathers wondered how to go about it and decided to find a way out: so they went to a herbalist. </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a6"
+                TIME_SLOT_REF1="ts15" TIME_SLOT_REF2="ts16">
+                <ANNOTATION_VALUE>The herbalist said they would offer a sacrifice.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a7"
+                TIME_SLOT_REF1="ts17" TIME_SLOT_REF2="ts18">
+                <ANNOTATION_VALUE>When you offer this sacrifice and you are on your way, wherever it spills that is where you will stay.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a8"
+                TIME_SLOT_REF1="ts19" TIME_SLOT_REF2="ts20">
+                <ANNOTATION_VALUE>They offered the sacrifice and were coming with it</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a9"
+                TIME_SLOT_REF1="ts21" TIME_SLOT_REF2="ts22">
+                <ANNOTATION_VALUE>When they got here, they stumbled and it spilled.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a10"
+                TIME_SLOT_REF1="ts23" TIME_SLOT_REF2="ts24">
+                <ANNOTATION_VALUE>They do call it "The sacrifice spilled".</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a11"
+                TIME_SLOT_REF1="ts25" TIME_SLOT_REF2="ts26">
+                <ANNOTATION_VALUE>We were the one who called it "it spilled" 'Adà'.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a12"
+                TIME_SLOT_REF1="ts27" TIME_SLOT_REF2="ts28">
+                <ANNOTATION_VALUE>Sacrifice spilled, the sacrifice we offered spilled, that's what we call "it spilled" 'Adà' today.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a13"
+                TIME_SLOT_REF1="ts29" TIME_SLOT_REF2="ts30">
+                <ANNOTATION_VALUE>That was how we settled in this place.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a14"
+                TIME_SLOT_REF1="ts33" TIME_SLOT_REF2="ts34">
+                <ANNOTATION_VALUE>They were just called a town but  different people came from different places but it got to the stage that when we camp somewhere the evil people will scatter us.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a15"
+                TIME_SLOT_REF1="ts35" TIME_SLOT_REF2="ts36">
+                <ANNOTATION_VALUE>Our forefathers sought for a way out and offered sacrifice.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a16"
+                TIME_SLOT_REF1="ts37" TIME_SLOT_REF2="ts38">
+                <ANNOTATION_VALUE>When they made findings, they were told to offer sacrifice.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a17"
+                TIME_SLOT_REF1="ts39" TIME_SLOT_REF2="ts40">
+                <ANNOTATION_VALUE>When you carry the sacrifice wherever you stumble and it spills, you should settle there.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a18"
+                TIME_SLOT_REF1="ts41" TIME_SLOT_REF2="ts42">
+                <ANNOTATION_VALUE>When they got here and fell, then they said, "okay, the sacrifice spilled".</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a19"
+                TIME_SLOT_REF1="ts43" TIME_SLOT_REF2="ts44">
+                <ANNOTATION_VALUE>That is why it is called Ada 'it spilled' today.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a20"
+                TIME_SLOT_REF1="ts45" TIME_SLOT_REF2="ts46">
+                <ANNOTATION_VALUE>That is how it is.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a21"
+                TIME_SLOT_REF1="ts47" TIME_SLOT_REF2="ts48">
+                <ANNOTATION_VALUE>That's the reason.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a22"
+                TIME_SLOT_REF1="ts49" TIME_SLOT_REF2="ts50">
+                <ANNOTATION_VALUE>The sacrifice spilled is what they call it spilled 'Adà '.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a23"
+                TIME_SLOT_REF1="ts53" TIME_SLOT_REF2="ts54">
+                <ANNOTATION_VALUE>We appreciate.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER ANNOTATOR="Babatunde Stephen"
+        LINGUISTIC_TYPE_REF="Translation"
+        PARTICIPANT="Babatunde Stephen" TIER_ID="Interviewer - Translation">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a24"
+                TIME_SLOT_REF1="ts1" TIME_SLOT_REF2="ts2">
+                <ANNOTATION_VALUE>It's time sir.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a25"
+                TIME_SLOT_REF1="ts5" TIME_SLOT_REF2="ts6">
+                <ANNOTATION_VALUE>How and what is the history attached to the name, Adà ?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a26"
+                TIME_SLOT_REF1="ts31" TIME_SLOT_REF2="ts32">
+                <ANNOTATION_VALUE>Do you know their previous name?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a27"
+                TIME_SLOT_REF1="ts51" TIME_SLOT_REF2="ts52">
+                <ANNOTATION_VALUE>Thank you sir.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <LINGUISTIC_TYPE GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="Translation" TIME_ALIGNABLE="true"/>
+    <CONSTRAINT
+        DESCRIPTION="Time subdivision of parent annotation's time interval, no time gaps allowed within this interval" STEREOTYPE="Time_Subdivision"/>
+    <CONSTRAINT
+        DESCRIPTION="Symbolic subdivision of a parent annotation. Annotations refering to the same parent are ordered" STEREOTYPE="Symbolic_Subdivision"/>
+    <CONSTRAINT DESCRIPTION="1-1 association with a parent annotation" STEREOTYPE="Symbolic_Association"/>
+    <CONSTRAINT
+        DESCRIPTION="Time alignable annotations within the parent annotation's time interval, gaps are allowed" STEREOTYPE="Included_In"/>
+</ANNOTATION_DOCUMENT>
