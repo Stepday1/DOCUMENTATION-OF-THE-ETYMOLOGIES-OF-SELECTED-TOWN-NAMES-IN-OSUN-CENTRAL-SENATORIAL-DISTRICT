@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ANNOTATION_DOCUMENT AUTHOR="" DATE="2025-08-14T08:17:19-08:00"
+    FORMAT="3.0" VERSION="3.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+    <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
+        <MEDIA_DESCRIPTOR
+            MEDIA_URL="file:///C:/Users/HP/Desktop/Chief Ejemu of Oke Irun.MOV"
+            MIME_TYPE="video/quicktime" RELATIVE_MEDIA_URL="./Chief Ejemu of Oke Irun.MOV"/>
+        <PROPERTY NAME="URN">urn:nl-mpi-tools-elan-eaf:f7bd62c6-73c5-4b22-97d0-cafeb51fa6b3</PROPERTY>
+        <PROPERTY NAME="lastUsedAnnotationId">22</PROPERTY>
+    </HEADER>
+    <TIME_ORDER>
+        <TIME_SLOT TIME_SLOT_ID="ts1" TIME_VALUE="3500"/>
+        <TIME_SLOT TIME_SLOT_ID="ts2" TIME_VALUE="8540"/>
+        <TIME_SLOT TIME_SLOT_ID="ts3" TIME_VALUE="10140"/>
+        <TIME_SLOT TIME_SLOT_ID="ts4" TIME_VALUE="14540"/>
+        <TIME_SLOT TIME_SLOT_ID="ts5" TIME_VALUE="25158"/>
+        <TIME_SLOT TIME_SLOT_ID="ts6" TIME_VALUE="35168"/>
+        <TIME_SLOT TIME_SLOT_ID="ts7" TIME_VALUE="37845"/>
+        <TIME_SLOT TIME_SLOT_ID="ts8" TIME_VALUE="50986"/>
+        <TIME_SLOT TIME_SLOT_ID="ts9" TIME_VALUE="51127"/>
+        <TIME_SLOT TIME_SLOT_ID="ts10" TIME_VALUE="57324"/>
+        <TIME_SLOT TIME_SLOT_ID="ts11" TIME_VALUE="57746"/>
+        <TIME_SLOT TIME_SLOT_ID="ts12" TIME_VALUE="63451"/>
+        <TIME_SLOT TIME_SLOT_ID="ts13" TIME_VALUE="63817"/>
+        <TIME_SLOT TIME_SLOT_ID="ts14" TIME_VALUE="75268"/>
+        <TIME_SLOT TIME_SLOT_ID="ts15" TIME_VALUE="75561"/>
+        <TIME_SLOT TIME_SLOT_ID="ts16" TIME_VALUE="90515"/>
+        <TIME_SLOT TIME_SLOT_ID="ts17" TIME_VALUE="90833"/>
+        <TIME_SLOT TIME_SLOT_ID="ts18" TIME_VALUE="98348"/>
+        <TIME_SLOT TIME_SLOT_ID="ts19" TIME_VALUE="99242"/>
+        <TIME_SLOT TIME_SLOT_ID="ts20" TIME_VALUE="103561"/>
+        <TIME_SLOT TIME_SLOT_ID="ts21" TIME_VALUE="103955"/>
+        <TIME_SLOT TIME_SLOT_ID="ts22" TIME_VALUE="114394"/>
+        <TIME_SLOT TIME_SLOT_ID="ts23" TIME_VALUE="114727"/>
+        <TIME_SLOT TIME_SLOT_ID="ts24" TIME_VALUE="115758"/>
+        <TIME_SLOT TIME_SLOT_ID="ts25" TIME_VALUE="116561"/>
+        <TIME_SLOT TIME_SLOT_ID="ts26" TIME_VALUE="120697"/>
+        <TIME_SLOT TIME_SLOT_ID="ts27" TIME_VALUE="121015"/>
+        <TIME_SLOT TIME_SLOT_ID="ts28" TIME_VALUE="122561"/>
+        <TIME_SLOT TIME_SLOT_ID="ts29" TIME_VALUE="122924"/>
+        <TIME_SLOT TIME_SLOT_ID="ts30" TIME_VALUE="131076"/>
+        <TIME_SLOT TIME_SLOT_ID="ts31" TIME_VALUE="131985"/>
+        <TIME_SLOT TIME_SLOT_ID="ts32" TIME_VALUE="133970"/>
+        <TIME_SLOT TIME_SLOT_ID="ts33" TIME_VALUE="134152"/>
+        <TIME_SLOT TIME_SLOT_ID="ts34" TIME_VALUE="140045"/>
+        <TIME_SLOT TIME_SLOT_ID="ts35" TIME_VALUE="140500"/>
+        <TIME_SLOT TIME_SLOT_ID="ts36" TIME_VALUE="142121"/>
+        <TIME_SLOT TIME_SLOT_ID="ts37" TIME_VALUE="143015"/>
+        <TIME_SLOT TIME_SLOT_ID="ts38" TIME_VALUE="147894"/>
+        <TIME_SLOT TIME_SLOT_ID="ts39" TIME_VALUE="148152"/>
+        <TIME_SLOT TIME_SLOT_ID="ts40" TIME_VALUE="152606"/>
+        <TIME_SLOT TIME_SLOT_ID="ts41" TIME_VALUE="152909"/>
+        <TIME_SLOT TIME_SLOT_ID="ts42" TIME_VALUE="160000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts43" TIME_VALUE="160500"/>
+        <TIME_SLOT TIME_SLOT_ID="ts44" TIME_VALUE="164788"/>
+    </TIME_ORDER>
+    <TIER ANNOTATOR="Babatunde Stephen"
+        LINGUISTIC_TYPE_REF="Translation"
+        PARTICIPANT="Lawrence Ìlò̩rí" TIER_ID="E̩je̩mu of Òkè Ìrùn - Translation">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a1"
+                TIME_SLOT_REF1="ts1" TIME_SLOT_REF2="ts2">
+                <ANNOTATION_VALUE>My name is Lawrence Ìlò̩rí, Chief E̩je̩mu of Òkè Ìrùn.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a2"
+                TIME_SLOT_REF1="ts5" TIME_SLOT_REF2="ts6">
+                <ANNOTATION_VALUE>Òkè Ìrùn  town has been in existence for a long time and it's a good town.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a3"
+                TIME_SLOT_REF1="ts7" TIME_SLOT_REF2="ts8">
+                <ANNOTATION_VALUE>The name of this town. Òkè Ìrùn is derived from Ants, </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a4"
+                TIME_SLOT_REF1="ts9" TIME_SLOT_REF2="ts10">
+                <ANNOTATION_VALUE>So, the ant is an insect we call soldier ants.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a5"
+                TIME_SLOT_REF1="ts11" TIME_SLOT_REF2="ts12">
+                <ANNOTATION_VALUE>So that was what brought about the name for</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a6"
+                TIME_SLOT_REF1="ts13" TIME_SLOT_REF2="ts14">
+                <ANNOTATION_VALUE>In the old times when war was about to invade the town, the soldier ants had surrounded the tow.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a7"
+                TIME_SLOT_REF1="ts15" TIME_SLOT_REF2="ts16">
+                <ANNOTATION_VALUE>So, the opponents who wanted to enslave this town then could not enter because they were attacked by the soldier ants.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a8"
+                TIME_SLOT_REF1="ts17" TIME_SLOT_REF2="ts18">
+                <ANNOTATION_VALUE>So, all their body was full of the soldier ants to the extent that they had to retreat.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a9"
+                TIME_SLOT_REF1="ts19" TIME_SLOT_REF2="ts20">
+                <ANNOTATION_VALUE>So that is the explanation for the soldier ant in the name.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a10"
+                TIME_SLOT_REF1="ts21" TIME_SLOT_REF2="ts22">
+                <ANNOTATION_VALUE>The Òkè 'mountain' in the name that  makes it Òkè Ìrùn, the mountain is at the boundary of our town, E̩ripa and Ò̩tan.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a11"
+                TIME_SLOT_REF1="ts23" TIME_SLOT_REF2="ts24">
+                <ANNOTATION_VALUE>That mouuntain is there.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a12"
+                TIME_SLOT_REF1="ts25" TIME_SLOT_REF2="ts26">
+                <ANNOTATION_VALUE>So, we call the place Òkè Bàbá Igbó Òkúta.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a13"
+                TIME_SLOT_REF1="ts27" TIME_SLOT_REF2="ts28">
+                <ANNOTATION_VALUE>Òkè Bàbá Igbó Òkúta’</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a14"
+                TIME_SLOT_REF1="ts29" TIME_SLOT_REF2="ts30">
+                <ANNOTATION_VALUE>Anything that want to happen in the town, there will be a sign from that bush.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a15"
+                TIME_SLOT_REF1="ts31" TIME_SLOT_REF2="ts32">
+                <ANNOTATION_VALUE>So, there will be a sign from there.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a16"
+                TIME_SLOT_REF1="ts33" TIME_SLOT_REF2="ts34">
+                <ANNOTATION_VALUE>Probably the king is about to die, there will be a sign from there.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a17"
+                TIME_SLOT_REF1="ts35" TIME_SLOT_REF2="ts36">
+                <ANNOTATION_VALUE>The do beat drums in that bush.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a18"
+                TIME_SLOT_REF1="ts37" TIME_SLOT_REF2="ts38">
+                <ANNOTATION_VALUE>For instance, we will have our Yam festival.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a19"
+                TIME_SLOT_REF1="ts39" TIME_SLOT_REF2="ts40">
+                <ANNOTATION_VALUE>So, the first sign will be from there.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a20"
+                TIME_SLOT_REF1="ts41" TIME_SLOT_REF2="ts42">
+                <ANNOTATION_VALUE>So, after getting the sign, we will then fix 11 days from the time of getting the sign to hold the festival.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a21"
+                TIME_SLOT_REF1="ts43" TIME_SLOT_REF2="ts44">
+                <ANNOTATION_VALUE>So that is the history of Òkè Ìrùn  and the things attached to Òkè Ìrùn.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER ANNOTATOR="Babatunde Stephen"
+        LINGUISTIC_TYPE_REF="Translation"
+        PARTICIPANT="Babatunde Stephen" TIER_ID="Interviewer - Translation">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a22"
+                TIME_SLOT_REF1="ts3" TIME_SLOT_REF2="ts4">
+                <ANNOTATION_VALUE>We want to ask about the history related to the formation of the name Òkè Ìrùn.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <LINGUISTIC_TYPE GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="Translation" TIME_ALIGNABLE="true"/>
+    <CONSTRAINT
+        DESCRIPTION="Time subdivision of parent annotation's time interval, no time gaps allowed within this interval" STEREOTYPE="Time_Subdivision"/>
+    <CONSTRAINT
+        DESCRIPTION="Symbolic subdivision of a parent annotation. Annotations refering to the same parent are ordered" STEREOTYPE="Symbolic_Subdivision"/>
+    <CONSTRAINT DESCRIPTION="1-1 association with a parent annotation" STEREOTYPE="Symbolic_Association"/>
+    <CONSTRAINT
+        DESCRIPTION="Time alignable annotations within the parent annotation's time interval, gaps are allowed" STEREOTYPE="Included_In"/>
+</ANNOTATION_DOCUMENT>

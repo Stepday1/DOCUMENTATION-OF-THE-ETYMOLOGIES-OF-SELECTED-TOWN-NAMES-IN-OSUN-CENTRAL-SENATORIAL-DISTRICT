@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ANNOTATION_DOCUMENT AUTHOR="" DATE="2025-08-12T13:21:17-08:00"
+    FORMAT="3.0" VERSION="3.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+    <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
+        <MEDIA_DESCRIPTOR
+            MEDIA_URL="file:///C:/Users/HP/Desktop/Elemoso Ogun Otan.MOV"
+            MIME_TYPE="video/quicktime" RELATIVE_MEDIA_URL="./Elemoso Ogun Otan.MOV"/>
+        <PROPERTY NAME="URN">urn:nl-mpi-tools-elan-eaf:e5f98dc6-98db-46ab-89a4-fe087f5c098b</PROPERTY>
+        <PROPERTY NAME="lastUsedAnnotationId">41</PROPERTY>
+    </HEADER>
+    <TIME_ORDER>
+        <TIME_SLOT TIME_SLOT_ID="ts1" TIME_VALUE="1660"/>
+        <TIME_SLOT TIME_SLOT_ID="ts2" TIME_VALUE="2300"/>
+        <TIME_SLOT TIME_SLOT_ID="ts3" TIME_VALUE="3040"/>
+        <TIME_SLOT TIME_SLOT_ID="ts4" TIME_VALUE="6060"/>
+        <TIME_SLOT TIME_SLOT_ID="ts5" TIME_VALUE="8180"/>
+        <TIME_SLOT TIME_SLOT_ID="ts6" TIME_VALUE="9280"/>
+        <TIME_SLOT TIME_SLOT_ID="ts7" TIME_VALUE="9460"/>
+        <TIME_SLOT TIME_SLOT_ID="ts8" TIME_VALUE="10880"/>
+        <TIME_SLOT TIME_SLOT_ID="ts9" TIME_VALUE="11280"/>
+        <TIME_SLOT TIME_SLOT_ID="ts10" TIME_VALUE="12000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts11" TIME_VALUE="12080"/>
+        <TIME_SLOT TIME_SLOT_ID="ts12" TIME_VALUE="14700"/>
+        <TIME_SLOT TIME_SLOT_ID="ts13" TIME_VALUE="15770"/>
+        <TIME_SLOT TIME_SLOT_ID="ts14" TIME_VALUE="21310"/>
+        <TIME_SLOT TIME_SLOT_ID="ts15" TIME_VALUE="22320"/>
+        <TIME_SLOT TIME_SLOT_ID="ts16" TIME_VALUE="22840"/>
+        <TIME_SLOT TIME_SLOT_ID="ts17" TIME_VALUE="23620"/>
+        <TIME_SLOT TIME_SLOT_ID="ts18" TIME_VALUE="27000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts19" TIME_VALUE="28410"/>
+        <TIME_SLOT TIME_SLOT_ID="ts20" TIME_VALUE="31930"/>
+        <TIME_SLOT TIME_SLOT_ID="ts21" TIME_VALUE="32670"/>
+        <TIME_SLOT TIME_SLOT_ID="ts22" TIME_VALUE="44170"/>
+        <TIME_SLOT TIME_SLOT_ID="ts23" TIME_VALUE="45450"/>
+        <TIME_SLOT TIME_SLOT_ID="ts24" TIME_VALUE="48980"/>
+        <TIME_SLOT TIME_SLOT_ID="ts25" TIME_VALUE="50510"/>
+        <TIME_SLOT TIME_SLOT_ID="ts26" TIME_VALUE="58660"/>
+        <TIME_SLOT TIME_SLOT_ID="ts27" TIME_VALUE="60550"/>
+        <TIME_SLOT TIME_SLOT_ID="ts28" TIME_VALUE="68760"/>
+        <TIME_SLOT TIME_SLOT_ID="ts29" TIME_VALUE="70640"/>
+        <TIME_SLOT TIME_SLOT_ID="ts30" TIME_VALUE="77960"/>
+        <TIME_SLOT TIME_SLOT_ID="ts31" TIME_VALUE="79130"/>
+        <TIME_SLOT TIME_SLOT_ID="ts32" TIME_VALUE="82630"/>
+        <TIME_SLOT TIME_SLOT_ID="ts33" TIME_VALUE="83400"/>
+        <TIME_SLOT TIME_SLOT_ID="ts34" TIME_VALUE="85220"/>
+        <TIME_SLOT TIME_SLOT_ID="ts35" TIME_VALUE="88240"/>
+        <TIME_SLOT TIME_SLOT_ID="ts36" TIME_VALUE="90420"/>
+        <TIME_SLOT TIME_SLOT_ID="ts37" TIME_VALUE="91730"/>
+        <TIME_SLOT TIME_SLOT_ID="ts38" TIME_VALUE="96970"/>
+        <TIME_SLOT TIME_SLOT_ID="ts39" TIME_VALUE="98490"/>
+        <TIME_SLOT TIME_SLOT_ID="ts40" TIME_VALUE="99790"/>
+        <TIME_SLOT TIME_SLOT_ID="ts41" TIME_VALUE="101040"/>
+        <TIME_SLOT TIME_SLOT_ID="ts42" TIME_VALUE="102390"/>
+        <TIME_SLOT TIME_SLOT_ID="ts43" TIME_VALUE="103870"/>
+        <TIME_SLOT TIME_SLOT_ID="ts44" TIME_VALUE="105020"/>
+        <TIME_SLOT TIME_SLOT_ID="ts45" TIME_VALUE="105170"/>
+        <TIME_SLOT TIME_SLOT_ID="ts46" TIME_VALUE="106490"/>
+        <TIME_SLOT TIME_SLOT_ID="ts47" TIME_VALUE="106730"/>
+        <TIME_SLOT TIME_SLOT_ID="ts48" TIME_VALUE="110820"/>
+        <TIME_SLOT TIME_SLOT_ID="ts49" TIME_VALUE="111760"/>
+        <TIME_SLOT TIME_SLOT_ID="ts50" TIME_VALUE="113190"/>
+        <TIME_SLOT TIME_SLOT_ID="ts51" TIME_VALUE="113720"/>
+        <TIME_SLOT TIME_SLOT_ID="ts52" TIME_VALUE="115530"/>
+        <TIME_SLOT TIME_SLOT_ID="ts53" TIME_VALUE="117260"/>
+        <TIME_SLOT TIME_SLOT_ID="ts54" TIME_VALUE="120980"/>
+        <TIME_SLOT TIME_SLOT_ID="ts55" TIME_VALUE="125840"/>
+        <TIME_SLOT TIME_SLOT_ID="ts56" TIME_VALUE="130050"/>
+        <TIME_SLOT TIME_SLOT_ID="ts57" TIME_VALUE="130940"/>
+        <TIME_SLOT TIME_SLOT_ID="ts58" TIME_VALUE="141290"/>
+        <TIME_SLOT TIME_SLOT_ID="ts59" TIME_VALUE="141690"/>
+        <TIME_SLOT TIME_SLOT_ID="ts60" TIME_VALUE="144040"/>
+        <TIME_SLOT TIME_SLOT_ID="ts61" TIME_VALUE="144040"/>
+        <TIME_SLOT TIME_SLOT_ID="ts62" TIME_VALUE="152980"/>
+        <TIME_SLOT TIME_SLOT_ID="ts63" TIME_VALUE="153600"/>
+        <TIME_SLOT TIME_SLOT_ID="ts64" TIME_VALUE="157980"/>
+        <TIME_SLOT TIME_SLOT_ID="ts65" TIME_VALUE="158210"/>
+        <TIME_SLOT TIME_SLOT_ID="ts66" TIME_VALUE="162230"/>
+        <TIME_SLOT TIME_SLOT_ID="ts67" TIME_VALUE="162560"/>
+        <TIME_SLOT TIME_SLOT_ID="ts68" TIME_VALUE="166310"/>
+        <TIME_SLOT TIME_SLOT_ID="ts69" TIME_VALUE="167120"/>
+        <TIME_SLOT TIME_SLOT_ID="ts70" TIME_VALUE="168480"/>
+        <TIME_SLOT TIME_SLOT_ID="ts71" TIME_VALUE="168740"/>
+        <TIME_SLOT TIME_SLOT_ID="ts72" TIME_VALUE="171870"/>
+        <TIME_SLOT TIME_SLOT_ID="ts73" TIME_VALUE="173340"/>
+        <TIME_SLOT TIME_SLOT_ID="ts74" TIME_VALUE="175360"/>
+        <TIME_SLOT TIME_SLOT_ID="ts75" TIME_VALUE="175560"/>
+        <TIME_SLOT TIME_SLOT_ID="ts76" TIME_VALUE="176400"/>
+        <TIME_SLOT TIME_SLOT_ID="ts77" TIME_VALUE="176570"/>
+        <TIME_SLOT TIME_SLOT_ID="ts78" TIME_VALUE="178140"/>
+        <TIME_SLOT TIME_SLOT_ID="ts79" TIME_VALUE="178400"/>
+        <TIME_SLOT TIME_SLOT_ID="ts80" TIME_VALUE="180950"/>
+        <TIME_SLOT TIME_SLOT_ID="ts81" TIME_VALUE="181670"/>
+        <TIME_SLOT TIME_SLOT_ID="ts82" TIME_VALUE="188280"/>
+    </TIME_ORDER>
+    <TIER ANNOTATOR="Babatunde Stephen"
+        LINGUISTIC_TYPE_REF="Translation" PARTICIPANT="Sunday Dàda" TIER_ID="E̩lé̩mò̩só̩ Ògún of Ò̩tan Ayégbajú - Translation">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a1"
+                TIME_SLOT_REF1="ts3" TIME_SLOT_REF2="ts4">
+                <ANNOTATION_VALUE>My name is Chief Sunday Dàda</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a2"
+                TIME_SLOT_REF1="ts7" TIME_SLOT_REF2="ts8">
+                <ANNOTATION_VALUE>E̩lé̩mò̩só̩ Ògún of Ò̩tan Ayégbajú</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a3"
+                TIME_SLOT_REF1="ts11" TIME_SLOT_REF2="ts12">
+                <ANNOTATION_VALUE>E̩lé̩mò̩só̩, Ògún, Ò̩tan Ayégbajú</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a4"
+                TIME_SLOT_REF1="ts15" TIME_SLOT_REF2="ts16">
+                <ANNOTATION_VALUE>Thank you.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a5"
+                TIME_SLOT_REF1="ts17" TIME_SLOT_REF2="ts18">
+                <ANNOTATION_VALUE>We are descendants of Ìjè̩shà, children of O̩wá.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a6"
+                TIME_SLOT_REF1="ts19" TIME_SLOT_REF2="ts20">
+                <ANNOTATION_VALUE>We left Ilé Ifè, all the children of O̩wá.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a7"
+                TIME_SLOT_REF1="ts21" TIME_SLOT_REF2="ts22">
+                <ANNOTATION_VALUE>When we left Ilé Ifè, the name of our household was Òke Atan in  Ilé Ifè, which explains the origin of Ò̩tan Ayégbajú.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a8"
+                TIME_SLOT_REF1="ts23" TIME_SLOT_REF2="ts24">
+                <ANNOTATION_VALUE>When we got to Ò̩tan Ilé, we stopped there.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a9"
+                TIME_SLOT_REF1="ts25" TIME_SLOT_REF2="ts26">
+                <ANNOTATION_VALUE>So, we stopped for a while there but Ò̩tan Ayégbajú and Ò̩tan Ilé are siblings.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a10"
+                TIME_SLOT_REF1="ts27" TIME_SLOT_REF2="ts28">
+                <ANNOTATION_VALUE>So when the older brother wanted to continue from there, the younger brother said he was tired and would settle there for an important reason.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a11"
+                TIME_SLOT_REF1="ts29" TIME_SLOT_REF2="ts30">
+                <ANNOTATION_VALUE>So, when we got to Ò̩tan Ayégbajú, the older brother settled there while the younger one was in Ò̩tan Ilé. </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a12"
+                TIME_SLOT_REF1="ts31" TIME_SLOT_REF2="ts32">
+                <ANNOTATION_VALUE>So, that's the explanation for Ò̩tan.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a13"
+                TIME_SLOT_REF1="ts33" TIME_SLOT_REF2="ts34">
+                <ANNOTATION_VALUE>We brought the name from Ilé Ifè.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a14"
+                TIME_SLOT_REF1="ts37" TIME_SLOT_REF2="ts38">
+                <ANNOTATION_VALUE>Our house is Òke Atan, the house is in Ilé Ifè called Òke Atan.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a15"
+                TIME_SLOT_REF1="ts39" TIME_SLOT_REF2="ts40">
+                <ANNOTATION_VALUE>That's our house in Ilé Ifè.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a16"
+                TIME_SLOT_REF1="ts41" TIME_SLOT_REF2="ts42">
+                <ANNOTATION_VALUE>We brought that name from there.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a17"
+                TIME_SLOT_REF1="ts45" TIME_SLOT_REF2="ts46">
+                <ANNOTATION_VALUE>became Ò̩tan Ayégbajú.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a18"
+                TIME_SLOT_REF1="ts47" TIME_SLOT_REF2="ts48">
+                <ANNOTATION_VALUE>Òke Atan, Ò̩tan Ayégbajú, Ò̩tan, they are all Itan.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a19"
+                TIME_SLOT_REF1="ts51" TIME_SLOT_REF2="ts52">
+                <ANNOTATION_VALUE> I'm a citizen of that Ayégbajú.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a20"
+                TIME_SLOT_REF1="ts53" TIME_SLOT_REF2="ts54">
+                <ANNOTATION_VALUE>So, that was where our forefather settled.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a21"
+                TIME_SLOT_REF1="ts57" TIME_SLOT_REF2="ts58">
+                <ANNOTATION_VALUE>Yes, in the days of our forefathers when there used to be war, all the powerful people do reside in a safe environment, somewhere they can hide.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a22"
+                TIME_SLOT_REF1="ts59" TIME_SLOT_REF2="ts60">
+                <ANNOTATION_VALUE>So they surrounded themselves with those stones.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a23"
+                TIME_SLOT_REF1="ts61" TIME_SLOT_REF2="ts62">
+                <ANNOTATION_VALUE>They realised the place was a pit and they will be able to see the enemies when they approach because there used to be a lot of battles then.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a24"
+                TIME_SLOT_REF1="ts63" TIME_SLOT_REF2="ts64">
+                <ANNOTATION_VALUE>So, they will see the battles approaching and ambush them.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a25"
+                TIME_SLOT_REF1="ts65" TIME_SLOT_REF2="ts66">
+                <ANNOTATION_VALUE>So, that was why they hid there, because the place is like a pit.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a26"
+                TIME_SLOT_REF1="ts67" TIME_SLOT_REF2="ts68">
+                <ANNOTATION_VALUE>It was the passerbys that do say Ò̩tan kòtò 'pit'.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a27"
+                TIME_SLOT_REF1="ts69" TIME_SLOT_REF2="ts70">
+                <ANNOTATION_VALUE>So we are Ò̩tan Ayégbajú.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a28"
+                TIME_SLOT_REF1="ts71" TIME_SLOT_REF2="ts72">
+                <ANNOTATION_VALUE>Our eulogy is Ò̩tan Àfòlé, the one with the land of kolanut.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a29"
+                TIME_SLOT_REF1="ts75" TIME_SLOT_REF2="ts76">
+                <ANNOTATION_VALUE>Ò̩tan is the real name.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a30"
+                TIME_SLOT_REF1="ts78" TIME_SLOT_REF2="ts80">
+                <ANNOTATION_VALUE>That Ayégbajú is a civilised name.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a31"
+                TIME_SLOT_REF1="ts81" TIME_SLOT_REF2="ts82">
+                <ANNOTATION_VALUE>Ò̩tan Ayégbajú, when everything began to become civilised, it became Ò̩tan Ayégbajú but Ò̩tan is our real name.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER ANNOTATOR="Babatunde Stephen"
+        LINGUISTIC_TYPE_REF="Translation"
+        PARTICIPANT="Babatunde Stephen" TIER_ID="Interviewer - Translation">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a32"
+                TIME_SLOT_REF1="ts1" TIME_SLOT_REF2="ts2">
+                <ANNOTATION_VALUE>What is your name sir?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a33"
+                TIME_SLOT_REF1="ts5" TIME_SLOT_REF2="ts6">
+                <ANNOTATION_VALUE>What is your chieftancy title?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a34"
+                TIME_SLOT_REF1="ts9" TIME_SLOT_REF2="ts10">
+                <ANNOTATION_VALUE>E̩lé̩mò̩só̩?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a35"
+                TIME_SLOT_REF1="ts13" TIME_SLOT_REF2="ts14">
+                <ANNOTATION_VALUE>I want to ask about how we formed the name, Ò̩tan .</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a36"
+                TIME_SLOT_REF1="ts35" TIME_SLOT_REF2="ts36">
+                <ANNOTATION_VALUE>How did you bring the name from Ilé Ifè?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a37"
+                TIME_SLOT_REF1="ts43" TIME_SLOT_REF2="ts44">
+                <ANNOTATION_VALUE>Ò̩tan became?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a38"
+                TIME_SLOT_REF1="ts49" TIME_SLOT_REF2="ts50">
+                <ANNOTATION_VALUE>What then is the explanation of Ayégbajú?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a39"
+                TIME_SLOT_REF1="ts55" TIME_SLOT_REF2="ts56">
+                <ANNOTATION_VALUE>They said the place was previously called Ò̩tan kòtò.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a40"
+                TIME_SLOT_REF1="ts73" TIME_SLOT_REF2="ts74">
+                <ANNOTATION_VALUE>That means the real name of the town is Ò̩tan.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a41"
+                TIME_SLOT_REF1="ts77" TIME_SLOT_REF2="ts79">
+                <ANNOTATION_VALUE>The Ayégbajú is just like an adjective.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <LINGUISTIC_TYPE GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="Translation" TIME_ALIGNABLE="true"/>
+    <CONSTRAINT
+        DESCRIPTION="Time subdivision of parent annotation's time interval, no time gaps allowed within this interval" STEREOTYPE="Time_Subdivision"/>
+    <CONSTRAINT
+        DESCRIPTION="Symbolic subdivision of a parent annotation. Annotations refering to the same parent are ordered" STEREOTYPE="Symbolic_Subdivision"/>
+    <CONSTRAINT DESCRIPTION="1-1 association with a parent annotation" STEREOTYPE="Symbolic_Association"/>
+    <CONSTRAINT
+        DESCRIPTION="Time alignable annotations within the parent annotation's time interval, gaps are allowed" STEREOTYPE="Included_In"/>
+</ANNOTATION_DOCUMENT>

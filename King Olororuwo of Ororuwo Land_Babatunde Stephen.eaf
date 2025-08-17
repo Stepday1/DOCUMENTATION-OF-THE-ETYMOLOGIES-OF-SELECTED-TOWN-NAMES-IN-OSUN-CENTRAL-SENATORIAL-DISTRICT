@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ANNOTATION_DOCUMENT AUTHOR="" DATE="2025-08-14T11:22:07-08:00"
+    FORMAT="3.0" VERSION="3.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+    <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
+        <MEDIA_DESCRIPTOR
+            MEDIA_URL="file:///C:/Users/HP/Desktop/King Olororuwo of Ororuwo Land.mp4"
+            MIME_TYPE="video/mp4" RELATIVE_MEDIA_URL="./King Olororuwo of Ororuwo Land.mp4"/>
+        <PROPERTY NAME="URN">urn:nl-mpi-tools-elan-eaf:d9166962-5b35-4fb2-8cda-90d4104fcd93</PROPERTY>
+        <PROPERTY NAME="lastUsedAnnotationId">63</PROPERTY>
+    </HEADER>
+    <TIME_ORDER>
+        <TIME_SLOT TIME_SLOT_ID="ts1" TIME_VALUE="60"/>
+        <TIME_SLOT TIME_SLOT_ID="ts2" TIME_VALUE="680"/>
+        <TIME_SLOT TIME_SLOT_ID="ts3" TIME_VALUE="2800"/>
+        <TIME_SLOT TIME_SLOT_ID="ts4" TIME_VALUE="13460"/>
+        <TIME_SLOT TIME_SLOT_ID="ts5" TIME_VALUE="14820"/>
+        <TIME_SLOT TIME_SLOT_ID="ts6" TIME_VALUE="23310"/>
+        <TIME_SLOT TIME_SLOT_ID="ts7" TIME_VALUE="24360"/>
+        <TIME_SLOT TIME_SLOT_ID="ts8" TIME_VALUE="31450"/>
+        <TIME_SLOT TIME_SLOT_ID="ts9" TIME_VALUE="34110"/>
+        <TIME_SLOT TIME_SLOT_ID="ts10" TIME_VALUE="44780"/>
+        <TIME_SLOT TIME_SLOT_ID="ts11" TIME_VALUE="48643"/>
+        <TIME_SLOT TIME_SLOT_ID="ts12" TIME_VALUE="61029"/>
+        <TIME_SLOT TIME_SLOT_ID="ts13" TIME_VALUE="61964"/>
+        <TIME_SLOT TIME_SLOT_ID="ts14" TIME_VALUE="79107"/>
+        <TIME_SLOT TIME_SLOT_ID="ts15" TIME_VALUE="80875"/>
+        <TIME_SLOT TIME_SLOT_ID="ts16" TIME_VALUE="90232"/>
+        <TIME_SLOT TIME_SLOT_ID="ts17" TIME_VALUE="91589"/>
+        <TIME_SLOT TIME_SLOT_ID="ts18" TIME_VALUE="94875"/>
+        <TIME_SLOT TIME_SLOT_ID="ts19" TIME_VALUE="96143"/>
+        <TIME_SLOT TIME_SLOT_ID="ts20" TIME_VALUE="103786"/>
+        <TIME_SLOT TIME_SLOT_ID="ts21" TIME_VALUE="104411"/>
+        <TIME_SLOT TIME_SLOT_ID="ts22" TIME_VALUE="110446"/>
+        <TIME_SLOT TIME_SLOT_ID="ts23" TIME_VALUE="111179"/>
+        <TIME_SLOT TIME_SLOT_ID="ts24" TIME_VALUE="114964"/>
+        <TIME_SLOT TIME_SLOT_ID="ts25" TIME_VALUE="116393"/>
+        <TIME_SLOT TIME_SLOT_ID="ts26" TIME_VALUE="121321"/>
+        <TIME_SLOT TIME_SLOT_ID="ts27" TIME_VALUE="122625"/>
+        <TIME_SLOT TIME_SLOT_ID="ts28" TIME_VALUE="130125"/>
+        <TIME_SLOT TIME_SLOT_ID="ts29" TIME_VALUE="131375"/>
+        <TIME_SLOT TIME_SLOT_ID="ts30" TIME_VALUE="135107"/>
+        <TIME_SLOT TIME_SLOT_ID="ts31" TIME_VALUE="135875"/>
+        <TIME_SLOT TIME_SLOT_ID="ts32" TIME_VALUE="140161"/>
+        <TIME_SLOT TIME_SLOT_ID="ts33" TIME_VALUE="141018"/>
+        <TIME_SLOT TIME_SLOT_ID="ts34" TIME_VALUE="144732"/>
+        <TIME_SLOT TIME_SLOT_ID="ts35" TIME_VALUE="146268"/>
+        <TIME_SLOT TIME_SLOT_ID="ts36" TIME_VALUE="149714"/>
+        <TIME_SLOT TIME_SLOT_ID="ts37" TIME_VALUE="150518"/>
+        <TIME_SLOT TIME_SLOT_ID="ts38" TIME_VALUE="153964"/>
+        <TIME_SLOT TIME_SLOT_ID="ts39" TIME_VALUE="153964"/>
+        <TIME_SLOT TIME_SLOT_ID="ts40" TIME_VALUE="157214"/>
+        <TIME_SLOT TIME_SLOT_ID="ts41" TIME_VALUE="157321"/>
+        <TIME_SLOT TIME_SLOT_ID="ts42" TIME_VALUE="168929"/>
+        <TIME_SLOT TIME_SLOT_ID="ts43" TIME_VALUE="169018"/>
+        <TIME_SLOT TIME_SLOT_ID="ts44" TIME_VALUE="177000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts45" TIME_VALUE="177821"/>
+        <TIME_SLOT TIME_SLOT_ID="ts46" TIME_VALUE="182357"/>
+        <TIME_SLOT TIME_SLOT_ID="ts47" TIME_VALUE="182696"/>
+        <TIME_SLOT TIME_SLOT_ID="ts48" TIME_VALUE="188643"/>
+        <TIME_SLOT TIME_SLOT_ID="ts49" TIME_VALUE="190768"/>
+        <TIME_SLOT TIME_SLOT_ID="ts50" TIME_VALUE="193357"/>
+        <TIME_SLOT TIME_SLOT_ID="ts51" TIME_VALUE="194286"/>
+        <TIME_SLOT TIME_SLOT_ID="ts52" TIME_VALUE="198679"/>
+        <TIME_SLOT TIME_SLOT_ID="ts53" TIME_VALUE="200750"/>
+        <TIME_SLOT TIME_SLOT_ID="ts54" TIME_VALUE="211946"/>
+        <TIME_SLOT TIME_SLOT_ID="ts55" TIME_VALUE="212232"/>
+        <TIME_SLOT TIME_SLOT_ID="ts56" TIME_VALUE="212232"/>
+        <TIME_SLOT TIME_SLOT_ID="ts57" TIME_VALUE="214964"/>
+        <TIME_SLOT TIME_SLOT_ID="ts58" TIME_VALUE="214964"/>
+        <TIME_SLOT TIME_SLOT_ID="ts59" TIME_VALUE="215411"/>
+        <TIME_SLOT TIME_SLOT_ID="ts60" TIME_VALUE="215411"/>
+        <TIME_SLOT TIME_SLOT_ID="ts61" TIME_VALUE="220446"/>
+        <TIME_SLOT TIME_SLOT_ID="ts62" TIME_VALUE="220446"/>
+        <TIME_SLOT TIME_SLOT_ID="ts63" TIME_VALUE="221179"/>
+        <TIME_SLOT TIME_SLOT_ID="ts64" TIME_VALUE="221179"/>
+        <TIME_SLOT TIME_SLOT_ID="ts65" TIME_VALUE="228125"/>
+        <TIME_SLOT TIME_SLOT_ID="ts66" TIME_VALUE="228125"/>
+        <TIME_SLOT TIME_SLOT_ID="ts67" TIME_VALUE="228911"/>
+        <TIME_SLOT TIME_SLOT_ID="ts68" TIME_VALUE="228911"/>
+        <TIME_SLOT TIME_SLOT_ID="ts69" TIME_VALUE="231857"/>
+        <TIME_SLOT TIME_SLOT_ID="ts70" TIME_VALUE="231857"/>
+        <TIME_SLOT TIME_SLOT_ID="ts71" TIME_VALUE="231857"/>
+        <TIME_SLOT TIME_SLOT_ID="ts72" TIME_VALUE="235179"/>
+        <TIME_SLOT TIME_SLOT_ID="ts73" TIME_VALUE="235607"/>
+        <TIME_SLOT TIME_SLOT_ID="ts74" TIME_VALUE="242375"/>
+        <TIME_SLOT TIME_SLOT_ID="ts75" TIME_VALUE="243161"/>
+        <TIME_SLOT TIME_SLOT_ID="ts76" TIME_VALUE="249964"/>
+        <TIME_SLOT TIME_SLOT_ID="ts77" TIME_VALUE="251143"/>
+        <TIME_SLOT TIME_SLOT_ID="ts78" TIME_VALUE="257875"/>
+        <TIME_SLOT TIME_SLOT_ID="ts79" TIME_VALUE="258571"/>
+        <TIME_SLOT TIME_SLOT_ID="ts80" TIME_VALUE="273018"/>
+        <TIME_SLOT TIME_SLOT_ID="ts81" TIME_VALUE="273268"/>
+        <TIME_SLOT TIME_SLOT_ID="ts82" TIME_VALUE="281482"/>
+        <TIME_SLOT TIME_SLOT_ID="ts83" TIME_VALUE="282054"/>
+        <TIME_SLOT TIME_SLOT_ID="ts84" TIME_VALUE="284821"/>
+        <TIME_SLOT TIME_SLOT_ID="ts85" TIME_VALUE="285054"/>
+        <TIME_SLOT TIME_SLOT_ID="ts86" TIME_VALUE="287161"/>
+        <TIME_SLOT TIME_SLOT_ID="ts87" TIME_VALUE="287304"/>
+        <TIME_SLOT TIME_SLOT_ID="ts88" TIME_VALUE="288179"/>
+        <TIME_SLOT TIME_SLOT_ID="ts89" TIME_VALUE="288607"/>
+        <TIME_SLOT TIME_SLOT_ID="ts90" TIME_VALUE="296464"/>
+        <TIME_SLOT TIME_SLOT_ID="ts91" TIME_VALUE="296518"/>
+        <TIME_SLOT TIME_SLOT_ID="ts92" TIME_VALUE="297268"/>
+        <TIME_SLOT TIME_SLOT_ID="ts93" TIME_VALUE="297839"/>
+        <TIME_SLOT TIME_SLOT_ID="ts94" TIME_VALUE="299375"/>
+        <TIME_SLOT TIME_SLOT_ID="ts95" TIME_VALUE="299518"/>
+        <TIME_SLOT TIME_SLOT_ID="ts96" TIME_VALUE="303054"/>
+        <TIME_SLOT TIME_SLOT_ID="ts97" TIME_VALUE="303714"/>
+        <TIME_SLOT TIME_SLOT_ID="ts98" TIME_VALUE="305429"/>
+        <TIME_SLOT TIME_SLOT_ID="ts99" TIME_VALUE="305929"/>
+        <TIME_SLOT TIME_SLOT_ID="ts100" TIME_VALUE="311964"/>
+        <TIME_SLOT TIME_SLOT_ID="ts101" TIME_VALUE="312821"/>
+        <TIME_SLOT TIME_SLOT_ID="ts102" TIME_VALUE="315214"/>
+        <TIME_SLOT TIME_SLOT_ID="ts103" TIME_VALUE="315268"/>
+        <TIME_SLOT TIME_SLOT_ID="ts104" TIME_VALUE="317875"/>
+        <TIME_SLOT TIME_SLOT_ID="ts105" TIME_VALUE="317911"/>
+        <TIME_SLOT TIME_SLOT_ID="ts106" TIME_VALUE="317911"/>
+        <TIME_SLOT TIME_SLOT_ID="ts107" TIME_VALUE="320946"/>
+        <TIME_SLOT TIME_SLOT_ID="ts108" TIME_VALUE="320946"/>
+        <TIME_SLOT TIME_SLOT_ID="ts109" TIME_VALUE="320964"/>
+        <TIME_SLOT TIME_SLOT_ID="ts110" TIME_VALUE="320964"/>
+        <TIME_SLOT TIME_SLOT_ID="ts111" TIME_VALUE="323089"/>
+        <TIME_SLOT TIME_SLOT_ID="ts112" TIME_VALUE="323089"/>
+        <TIME_SLOT TIME_SLOT_ID="ts113" TIME_VALUE="326357"/>
+        <TIME_SLOT TIME_SLOT_ID="ts114" TIME_VALUE="327964"/>
+        <TIME_SLOT TIME_SLOT_ID="ts115" TIME_VALUE="328161"/>
+        <TIME_SLOT TIME_SLOT_ID="ts116" TIME_VALUE="335179"/>
+        <TIME_SLOT TIME_SLOT_ID="ts117" TIME_VALUE="336446"/>
+        <TIME_SLOT TIME_SLOT_ID="ts118" TIME_VALUE="336571"/>
+        <TIME_SLOT TIME_SLOT_ID="ts119" TIME_VALUE="337054"/>
+        <TIME_SLOT TIME_SLOT_ID="ts120" TIME_VALUE="340268"/>
+        <TIME_SLOT TIME_SLOT_ID="ts121" TIME_VALUE="341446"/>
+        <TIME_SLOT TIME_SLOT_ID="ts122" TIME_VALUE="343321"/>
+        <TIME_SLOT TIME_SLOT_ID="ts123" TIME_VALUE="343857"/>
+        <TIME_SLOT TIME_SLOT_ID="ts124" TIME_VALUE="345089"/>
+    </TIME_ORDER>
+    <TIER ANNOTATOR="Babatunde Stephen"
+        LINGUISTIC_TYPE_REF="Translation"
+        PARTICIPANT="Kamarudeen Adéye̩mí Adéyanjú" TIER_ID="O̩ló̩rò̩rúwò̩ of Ò̩rò̩rúwò̩ - Translation">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a1"
+                TIME_SLOT_REF1="ts3" TIME_SLOT_REF2="ts4">
+                <ANNOTATION_VALUE>King Kamarudeen Adéye̩mí Adéyanjú, Ìlúfé̩milóyè 1, Aláwodé  4, O̩ló̩rò̩rúwò̩ of Ò̩rò̩rúwò̩ Land.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a9"
+                TIME_SLOT_REF1="ts56" TIME_SLOT_REF2="ts58">
+                <ANNOTATION_VALUE>That is, where was the demonic child taken to?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a10"
+                TIME_SLOT_REF1="ts60" TIME_SLOT_REF2="ts62">
+                <ANNOTATION_VALUE>Where the demonic child was taken to is where there are many Òrúwo̩ trees.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a11"
+                TIME_SLOT_REF1="ts64" TIME_SLOT_REF2="ts66">
+                <ANNOTATION_VALUE>The demonic child that was taken out in the midnight was taken to where there are many Òrúwo̩ trees. </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a36"
+                TIME_SLOT_REF1="ts68" TIME_SLOT_REF2="ts70">
+                <ANNOTATION_VALUE>Where the midnight demon was taken to.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a43"
+                TIME_SLOT_REF1="ts110" TIME_SLOT_REF2="ts112">
+                <ANNOTATION_VALUE>Where the midnight demon was taken to.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a44"
+                TIME_SLOT_REF1="ts113" TIME_SLOT_REF2="ts114">
+                <ANNOTATION_VALUE>That is what they call, Ò̩rò̩rúwò̩. </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER ANNOTATOR="Babatunde Stephen"
+        LINGUISTIC_TYPE_REF="Translation"
+        PARTICIPANT="Babatunde Stephen" TIER_ID="Interviewer - Translation">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a2"
+                TIME_SLOT_REF1="ts1" TIME_SLOT_REF2="ts2">
+                <ANNOTATION_VALUE>What is your name sir?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a3"
+                TIME_SLOT_REF1="ts5" TIME_SLOT_REF2="ts6">
+                <ANNOTATION_VALUE>So, we want to ask about the history attached to the formation of name, Ò̩rò̩rúwò̩, why do we call it Ò̩rò̩rúwò̩, how did we come about the name?</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a45"
+                TIME_SLOT_REF1="ts106" TIME_SLOT_REF2="ts108">
+                <ANNOTATION_VALUE>You said, "where the demon was taken to".</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER ANNOTATOR="Babatunde Stephen"
+        LINGUISTIC_TYPE_REF="Transcription"
+        PARTICIPANT="Kamarudeen Adéye̩mí Adéyanjú" TIER_ID="O̩ló̩rò̩rúwò̩ of Ò̩rò̩rúwò̩ - Transcription">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a4"
+                TIME_SLOT_REF1="ts7" TIME_SLOT_REF2="ts8">
+                <ANNOTATION_VALUE>Ò̩rò̩rúwò̩ is one of the ancient towns in Yoruba land, precisely in Osun State.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a5"
+                TIME_SLOT_REF1="ts9" TIME_SLOT_REF2="ts10">
+                <ANNOTATION_VALUE>Ò̩rò̩rúwò̩ is a town located in between Ìrágbìjí and Adà and it also shares boundary with Aágba</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a6"
+                TIME_SLOT_REF1="ts11" TIME_SLOT_REF2="ts12">
+                <ANNOTATION_VALUE>Ò̩rò̩rúwò̩ is an integral part of Ìlá Ò̩ràngún because the founder of Ìlá Ò̩ràngún, Ajagunlà Fágbàmílà migrated from Ilé Ifè.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a7"
+                TIME_SLOT_REF1="ts13" TIME_SLOT_REF2="ts14">
+                <ANNOTATION_VALUE>He was given his staff of office and the staff of office is the one that is directing him that wherever it touches the ground, that is where he will stay.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a8"
+                TIME_SLOT_REF1="ts15" TIME_SLOT_REF2="ts16">
+                <ANNOTATION_VALUE>Eventually, it touched the ground on Ò̩rò̩rúwò̩ and when it touched the ground, he believed that this might be the place for him to settle.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a12"
+                TIME_SLOT_REF1="ts17" TIME_SLOT_REF2="ts18">
+                <ANNOTATION_VALUE>In line with the Yoruba tradition, he consulted Ifá oracle.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a13"
+                TIME_SLOT_REF1="ts19" TIME_SLOT_REF2="ts20">
+                <ANNOTATION_VALUE>How fortunately, the Ifá told him that the land is his but he is not the one to settle there.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a14"
+                TIME_SLOT_REF1="ts21" TIME_SLOT_REF2="ts22">
+                <ANNOTATION_VALUE>It should be preserved for the incoming generation, therefore he should move forward.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a15"
+                TIME_SLOT_REF1="ts23" TIME_SLOT_REF2="ts24">
+                <ANNOTATION_VALUE>And that's why he went far till he reached Ìlá Ò̩ràngún.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a16"
+                TIME_SLOT_REF1="ts25" TIME_SLOT_REF2="ts26">
+                <ANNOTATION_VALUE>Ehen he got to Ìlá Ò̩ràngún, he settled.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a17"
+                TIME_SLOT_REF1="ts27" TIME_SLOT_REF2="ts28">
+                <ANNOTATION_VALUE>And as time goes on, the 10th IÒ̩ràngún of Ìlá gave birth to a child.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a18"
+                TIME_SLOT_REF1="ts29" TIME_SLOT_REF2="ts30">
+                <ANNOTATION_VALUE>And when the child was born, they saw a mark round his head.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a19"
+                TIME_SLOT_REF1="ts31" TIME_SLOT_REF2="ts32">
+                <ANNOTATION_VALUE>And they were so surprised that what kind of this.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a20"
+                TIME_SLOT_REF1="ts33" TIME_SLOT_REF2="ts34">
+                <ANNOTATION_VALUE>D - E - M - O - N which means O̩rò̩ </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a21"
+                TIME_SLOT_REF1="ts35" TIME_SLOT_REF2="ts36">
+                <ANNOTATION_VALUE>So the people called it "child of demon" that is "O̩rò̩ o̩mo̩".</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a22"
+                TIME_SLOT_REF1="ts37" TIME_SLOT_REF2="ts38">
+                <ANNOTATION_VALUE>How fortunately, they consulted Ifá oracle that "why this?".</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a23"
+                TIME_SLOT_REF1="ts39" TIME_SLOT_REF2="ts40">
+                <ANNOTATION_VALUE>You know, in those days they believe in Ifá.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a24"
+                TIME_SLOT_REF1="ts41" TIME_SLOT_REF2="ts42">
+                <ANNOTATION_VALUE>And the Ifá told them that, that sign is not a bad homage, that it's a good homoage pointing that that boy is a prince and he is going to be crowned but not in this town.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a25"
+                TIME_SLOT_REF1="ts43" TIME_SLOT_REF2="ts44">
+                <ANNOTATION_VALUE>That they should go and investigate, that his great father has earlier settled somewhere, that is where he will go.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a26"
+                TIME_SLOT_REF1="ts45" TIME_SLOT_REF2="ts46">
+                <ANNOTATION_VALUE>Then they now asked that "how shall we be able to identify this place?".</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a27"
+                TIME_SLOT_REF1="ts47" TIME_SLOT_REF2="ts48">
+                <ANNOTATION_VALUE>They said wherever there is what we call this tree that is common there, 'Igi Òrúwo̩'.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a28"
+                TIME_SLOT_REF1="ts49" TIME_SLOT_REF2="ts50">
+                <ANNOTATION_VALUE>So, that is how they traced it back to Ò̩rò̩rúwò̩. </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a29"
+                TIME_SLOT_REF1="ts51" TIME_SLOT_REF2="ts52">
+                <ANNOTATION_VALUE>And at the same time, before they left, this discussion came up during the midnight.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a30"
+                TIME_SLOT_REF1="ts53" TIME_SLOT_REF2="ts54">
+                <ANNOTATION_VALUE>And that is to say that the matter that discuss in the midnight and the child that taken away the demon child that taken away in this night where the child has been taken to.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a31"
+                TIME_SLOT_REF1="ts55" TIME_SLOT_REF2="ts57">
+                <ANNOTATION_VALUE>Ìye̩n niípé, ibo ni o̩rò̩ o̩mo̩ ye̩n wo̩lè sí. </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a32"
+                TIME_SLOT_REF1="ts59" TIME_SLOT_REF2="ts61">
+                <ANNOTATION_VALUE>Ibi tí o̩rò̩ o̩mo̩ ye̩n wo̩lè sí ní ìlú tí igi òrúwo̩ pò̩ sí.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a33"
+                TIME_SLOT_REF1="ts63" TIME_SLOT_REF2="ts65">
+                <ANNOTATION_VALUE>O̩rò̩ o̩mo̩ tí wó̩n gbé jáde lóru, ibi tó wo̩lè sí, Ìlú tí igi òrúwo̩ pò̩ sí, O̩rò̩ òrúwo̩.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a34"
+                TIME_SLOT_REF1="ts67" TIME_SLOT_REF2="ts69">
+                <ANNOTATION_VALUE>O̩rò̩ òrú wo̩lè̩, tí o̩rò̩ òrú wo̩lè̩ sí.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a37"
+                TIME_SLOT_REF1="ts71" TIME_SLOT_REF2="ts72">
+                <ANNOTATION_VALUE>That’s what, that’s how the name Ò̩rò̩rúwò̩ sprang up.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a38"
+                TIME_SLOT_REF1="ts73" TIME_SLOT_REF2="ts74">
+                <ANNOTATION_VALUE>And up till today, the ancenstors of Ò̩rò̩rúwò̩ trace back to Ìlá.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a39"
+                TIME_SLOT_REF1="ts75" TIME_SLOT_REF2="ts76">
+                <ANNOTATION_VALUE>So up till today, the compound of Ò̩rò̩rúwò̩ people is know as Òkómo̩ compound.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a40"
+                TIME_SLOT_REF1="ts77" TIME_SLOT_REF2="ts78">
+                <ANNOTATION_VALUE>We call it Òkómo̩ Kásà so they shortened it to Òkómo̩ compound at Ìsàlè̩ Ìsè̩dó.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a41"
+                TIME_SLOT_REF1="ts79" TIME_SLOT_REF2="ts80">
+                <ANNOTATION_VALUE>It was  O̩ló̩rò̩rúwò̩  inherited a sacred crown from Ìlá and that is why he is different from other Obas who was given crown by military head of state then, No. </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a42"
+                TIME_SLOT_REF1="ts81" TIME_SLOT_REF2="ts82">
+                <ANNOTATION_VALUE>From the onset, Ò̩rò̩rúwò̩ is known with ancient crown being inherited from Ìlá  Ò̩ràngún.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a46"
+                TIME_SLOT_REF1="ts85" TIME_SLOT_REF2="ts86">
+                <ANNOTATION_VALUE>Yes, Òrúwo̩.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a47"
+                TIME_SLOT_REF1="ts90" TIME_SLOT_REF2="ts93">
+                <ANNOTATION_VALUE>Òrúwo̩ is a tree.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a48"
+                TIME_SLOT_REF1="ts96" TIME_SLOT_REF2="ts98">
+                <ANNOTATION_VALUE>You can still see some part of it now.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a49"
+                TIME_SLOT_REF1="ts99" TIME_SLOT_REF2="ts100">
+                <ANNOTATION_VALUE>That one, the one you are looking at there, this one you are looking at is Òrúwo̩ tree. </ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a50"
+                TIME_SLOT_REF1="ts101" TIME_SLOT_REF2="ts103">
+                <ANNOTATION_VALUE>So, we use it as a symbol.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a51"
+                TIME_SLOT_REF1="ts109" TIME_SLOT_REF2="ts111">
+                <ANNOTATION_VALUE>o̩rò̩ òrú wo̩lè̩ sí</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a52"
+                TIME_SLOT_REF1="ts116" TIME_SLOT_REF2="ts117">
+                <ANNOTATION_VALUE>history</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a53"
+                TIME_SLOT_REF1="ts118" TIME_SLOT_REF2="ts120">
+                <ANNOTATION_VALUE>In two different ways, yes.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a54"
+                TIME_SLOT_REF1="ts121" TIME_SLOT_REF2="ts122">
+                <ANNOTATION_VALUE>You are very correct.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER ANNOTATOR="Babatunde Stephen"
+        LINGUISTIC_TYPE_REF="Transcription"
+        PARTICIPANT="Babatunde Stephen" TIER_ID="Interviewer - Transcription">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a55"
+                TIME_SLOT_REF1="ts83" TIME_SLOT_REF2="ts84">
+                <ANNOTATION_VALUE>You mentioned about Òrúwò̩ tree.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a56"
+                TIME_SLOT_REF1="ts87" TIME_SLOT_REF2="ts88">
+                <ANNOTATION_VALUE>Òrúwo̩, sorry.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a57"
+                TIME_SLOT_REF1="ts89" TIME_SLOT_REF2="ts91">
+                <ANNOTATION_VALUE>So, from what you said now, the 'O̩rò̩' is 'a demon' and 'Òrúwo̩' is the tree.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a58"
+                TIME_SLOT_REF1="ts92" TIME_SLOT_REF2="ts94">
+                <ANNOTATION_VALUE>Òrúwo̩  is a tree, sorry sir.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a59"
+                TIME_SLOT_REF1="ts95" TIME_SLOT_REF2="ts97">
+                <ANNOTATION_VALUE>So, does the tree still exist? and you talked about where</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a60"
+                TIME_SLOT_REF1="ts102" TIME_SLOT_REF2="ts104">
+                <ANNOTATION_VALUE>You said something about, I will like to say it in Yoruba.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a61"
+                TIME_SLOT_REF1="ts105" TIME_SLOT_REF2="ts107">
+                <ANNOTATION_VALUE>You said, "Ibi tí o̩rò̩ wo̩lè̩ sí".</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a62"
+                TIME_SLOT_REF1="ts115" TIME_SLOT_REF2="ts119">
+                <ANNOTATION_VALUE>So, that is, the Ò̩rò̩rúwò̩ itself, it has two ways that we can trace the formation of name.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a63"
+                TIME_SLOT_REF1="ts123" TIME_SLOT_REF2="ts124">
+                <ANNOTATION_VALUE>Thank you very much sir.</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <LINGUISTIC_TYPE GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="Translation" TIME_ALIGNABLE="true"/>
+    <LINGUISTIC_TYPE GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="Transcription" TIME_ALIGNABLE="true"/>
+    <CONSTRAINT
+        DESCRIPTION="Time subdivision of parent annotation's time interval, no time gaps allowed within this interval" STEREOTYPE="Time_Subdivision"/>
+    <CONSTRAINT
+        DESCRIPTION="Symbolic subdivision of a parent annotation. Annotations refering to the same parent are ordered" STEREOTYPE="Symbolic_Subdivision"/>
+    <CONSTRAINT DESCRIPTION="1-1 association with a parent annotation" STEREOTYPE="Symbolic_Association"/>
+    <CONSTRAINT
+        DESCRIPTION="Time alignable annotations within the parent annotation's time interval, gaps are allowed" STEREOTYPE="Included_In"/>
+</ANNOTATION_DOCUMENT>
